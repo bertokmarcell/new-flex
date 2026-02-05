@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.2em;
+    background-color: rgb(245, 236, 220);
+}
+aside{
+    font-size: 20px;
+}
+
+main,
+main>*,
+article>div {
+    border: 1px solid gray;
+    padding: 10pt;
+}
+
+main {
+    width: 90%;
+    max-width: 900px;
+    margin:auto;
+    background-color: #fff;
+}
+p {
+    padding:10pt 0 ;
+    text-align: justify;
+}
+#active {
+    background-color: brown;
+}
+
+.cikk {
+    background-color: #f3f3f3;
+    flex: 0 1 30%;
+
+}
+
+.cikk:nth-child(3){
+    order: -3;
+}
+.cikk:nth-child(1){
+    order: -2;
+}
+.cikk:nth-child(2){
+    order: -1;
+}
+
+
+
+.cikk img {
+    width: 100%;
+    border-radius: 5px;
+}
+article{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
